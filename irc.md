@@ -1,9 +1,9 @@
-irc
-===
 **All of the following are located in the modules** `pybot.irc`
 
-## The Irc_event class
-#### Attributes and methods
+#### The Irc_event class
+An Irc_event represents a line of the IRC protocol.
+
+###### Attributes and methods
 ```python
 class Irc_event ( object ):
     # Attribtues
@@ -14,7 +14,7 @@ class Irc_event ( object ):
     self.args # Arguments of the event
     self.signal # Signal string sent by Irc_server.send_event ()
 ```
-#### Initialisation
+###### Initialisation
 An Irc_event can be created by:<br>
 
 1: Passing it a line of the IRC protocol, which will then be parsed:
@@ -26,8 +26,10 @@ event = irc.Irc_event ( ":name!user@host PRIVMS :Hello." )
 event = irc.Irc_event ( "PRIVMSG", "#python", "Hello." )
 ```
 
-## The Irc_server class
-####Attributes and methods
+#### The Irc_server class
+An Irc_server represents the connection to an IRC server.
+
+###### Attributes and methods
 ```python
 class Irc_server ( object ):
     # Attributes
@@ -45,7 +47,7 @@ class Irc_server ( object ):
     def send_event ( self, event ) # Send an event over the connection
 ```
 
-#### Initialisation
+###### Initialisation
 An Irc_server is created by passing it a Data_container object containing the following values:
 ```
 name: Identifier

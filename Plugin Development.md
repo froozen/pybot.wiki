@@ -1,7 +1,4 @@
-Plugin Development
-==================
-
-## Creating a basic command
+#### Creating a basic command
 ```python
 from pybot import plugin_manager, irc
 
@@ -11,13 +8,13 @@ def hello_command ( command, server ):
     # Send the event
     server.send_event ( hello_event )
 
-## Register the command
+#### Register the command
 plugin_manager.register_command ( "hello", hello_command )
 ```
 
 This code creates a command that can be called by writing `)hello` in the channel.
 
-## Creating a basic handler
+#### Creating a basic handler
 ```python
 from pybot import plugin_manager, irc
 
