@@ -5,10 +5,10 @@ An Irc_event represents a line of the IRC protocol.
 
 ###### Attributes and methods
 ```python
-class Irc_event ( object ):
+class Irc_event(object):
     # Attribtues
-    self.name # Name of the origin ( either nickname or server )
-    self.user # User part of the origin ( user@host )
+    self.name # Name of the origin(either nickname or server)
+    self.user # User part of the origin(user@host)
     self.host # Host part of the origin
     self.type # Type of the event
     self.args # Arguments of the event
@@ -19,11 +19,11 @@ An Irc_event can be created by:<br>
 
 1: Passing it a line of the IRC protocol, which will then be parsed:
 ```python
-event = irc.Irc_event ( ":name!user@host PRIVMS :Hello." )
+event = irc.Irc_event(":name!user@host PRIVMS :Hello.")
 ```
 2: Passing it a type and an arbitriary amount of arguments:
 ```python
-event = irc.Irc_event ( "PRIVMSG", "#python", "Hello." )
+event = irc.Irc_event("PRIVMSG", "#python", "Hello.")
 ```
 
 #### The Irc_server class
@@ -31,7 +31,7 @@ An Irc_server represents the connection to an IRC server.
 
 ###### Attributes and methods
 ```python
-class Irc_server ( object ):
+class Irc_server(object):
     # Attributes
     self.port # The port it is connected to
     self.host # The hostname of the server it is connected to
@@ -44,7 +44,7 @@ class Irc_server ( object ):
     self.user_data # A User_data object
 
     # Methods
-    def send_event ( self, event ) # Send an event over the connection
+    def send_event(self, event) # Send an event over the connection
 ```
 
 ###### Initialisation
@@ -52,7 +52,7 @@ An Irc_server is created by passing it a Data_container object containing the fo
 ```
 name: Identifier
 host: Address of the server
-port: Port of ther server ( optional
+port: Port of ther server(optional
 nick: Nickname the bot should connect as
-channels: Channels to join upon connect ( optional )
+channels: Channels to join upon connect(optional)
 ```
